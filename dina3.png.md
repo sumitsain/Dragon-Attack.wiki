@@ -1,0 +1,1 @@
+![](http://css-animation.appspot.com/images/dina3.png)
